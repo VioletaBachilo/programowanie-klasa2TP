@@ -1,0 +1,15 @@
+C:\Users\Danil\Downloads\Violeta Bachilo 2TP\Violeta Bachilo 2TP\obj\Debug\net10.0\Violeta Bachilo 2TP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Danil\Downloads\Violeta Bachilo 2TP\Violeta Bachilo 2TP\obj\Debug\net10.0\Violeta Bachilo 2TP.AssemblyInfoInputs.cache
+C:\Users\Danil\Downloads\Violeta Bachilo 2TP\Violeta Bachilo 2TP\obj\Debug\net10.0\Violeta Bachilo 2TP.AssemblyInfo.cs
+C:\Users\Danil\Downloads\Violeta Bachilo 2TP\Violeta Bachilo 2TP\obj\Debug\net10.0\Violeta Bachilo 2TP.csproj.CoreCompileInputs.cache
+C:\Users\Danil\Downloads\Violeta Bachilo 2TP\Violeta Bachilo 2TP\bin\Debug\net10.0\Violeta Bachilo 2TP.exe
+C:\Users\Danil\Downloads\Violeta Bachilo 2TP\Violeta Bachilo 2TP\bin\Debug\net10.0\Violeta Bachilo 2TP.deps.json
+C:\Users\Danil\Downloads\Violeta Bachilo 2TP\Violeta Bachilo 2TP\bin\Debug\net10.0\Violeta Bachilo 2TP.runtimeconfig.json
+C:\Users\Danil\Downloads\Violeta Bachilo 2TP\Violeta Bachilo 2TP\bin\Debug\net10.0\Violeta Bachilo 2TP.dll
+C:\Users\Danil\Downloads\Violeta Bachilo 2TP\Violeta Bachilo 2TP\bin\Debug\net10.0\Violeta Bachilo 2TP.pdb
+C:\Users\Danil\Downloads\Violeta Bachilo 2TP\Violeta Bachilo 2TP\obj\Debug\net10.0\Violeta Bachilo 2TP.dll
+C:\Users\Danil\Downloads\Violeta Bachilo 2TP\Violeta Bachilo 2TP\obj\Debug\net10.0\refint\Violeta Bachilo 2TP.dll
+C:\Users\Danil\Downloads\Violeta Bachilo 2TP\Violeta Bachilo 2TP\obj\Debug\net10.0\Violeta Bachilo 2TP.pdb
+C:\Users\Danil\Downloads\Violeta Bachilo 2TP\Violeta Bachilo 2TP\obj\Debug\net10.0\Violeta Bachilo 2TP.genruntimeconfig.cache
+C:\Users\Danil\Downloads\Violeta Bachilo 2TP\Violeta Bachilo 2TP\obj\Debug\net10.0\ref\Violeta Bachilo 2TP.dll
+C:\Users\Danil\Downloads\Violeta Bachilo 2TP\Violeta Bachilo 2TP\obj\Debug\net10.0\Violeta .6009C270.Up2Date
