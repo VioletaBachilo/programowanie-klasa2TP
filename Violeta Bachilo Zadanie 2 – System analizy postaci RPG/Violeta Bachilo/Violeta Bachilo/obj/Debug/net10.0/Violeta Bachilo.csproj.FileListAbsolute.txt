@@ -1,0 +1,30 @@
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo c#\Violeta Bachilo\Violeta Bachilo\obj\Debug\net10.0\Violeta Bachilo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo c#\Violeta Bachilo\Violeta Bachilo\obj\Debug\net10.0\Violeta Bachilo.AssemblyInfoInputs.cache
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo c#\Violeta Bachilo\Violeta Bachilo\obj\Debug\net10.0\Violeta Bachilo.AssemblyInfo.cs
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo c#\Violeta Bachilo\Violeta Bachilo\obj\Debug\net10.0\Violeta Bachilo.csproj.CoreCompileInputs.cache
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo c#\Violeta Bachilo\Violeta Bachilo\bin\Debug\net10.0\Violeta Bachilo.exe
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo c#\Violeta Bachilo\Violeta Bachilo\bin\Debug\net10.0\Violeta Bachilo.deps.json
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo c#\Violeta Bachilo\Violeta Bachilo\bin\Debug\net10.0\Violeta Bachilo.runtimeconfig.json
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo c#\Violeta Bachilo\Violeta Bachilo\bin\Debug\net10.0\Violeta Bachilo.dll
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo c#\Violeta Bachilo\Violeta Bachilo\bin\Debug\net10.0\Violeta Bachilo.pdb
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo c#\Violeta Bachilo\Violeta Bachilo\obj\Debug\net10.0\Violeta Bachilo.dll
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo c#\Violeta Bachilo\Violeta Bachilo\obj\Debug\net10.0\refint\Violeta Bachilo.dll
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo c#\Violeta Bachilo\Violeta Bachilo\obj\Debug\net10.0\Violeta Bachilo.pdb
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo c#\Violeta Bachilo\Violeta Bachilo\obj\Debug\net10.0\Violeta Bachilo.genruntimeconfig.cache
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo c#\Violeta Bachilo\Violeta Bachilo\obj\Debug\net10.0\ref\Violeta Bachilo.dll
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo c#\Violeta Bachilo\Violeta Bachilo\obj\Debug\net10.0\Violeta .0D11D6CE.Up2Date
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo Zadanie 2 – System analizy postaci RPG\Violeta Bachilo\Violeta Bachilo\bin\Debug\net10.0\Violeta Bachilo.exe
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo Zadanie 2 – System analizy postaci RPG\Violeta Bachilo\Violeta Bachilo\bin\Debug\net10.0\Violeta Bachilo.deps.json
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo Zadanie 2 – System analizy postaci RPG\Violeta Bachilo\Violeta Bachilo\bin\Debug\net10.0\Violeta Bachilo.runtimeconfig.json
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo Zadanie 2 – System analizy postaci RPG\Violeta Bachilo\Violeta Bachilo\bin\Debug\net10.0\Violeta Bachilo.dll
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo Zadanie 2 – System analizy postaci RPG\Violeta Bachilo\Violeta Bachilo\bin\Debug\net10.0\Violeta Bachilo.pdb
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo Zadanie 2 – System analizy postaci RPG\Violeta Bachilo\Violeta Bachilo\obj\Debug\net10.0\Violeta Bachilo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo Zadanie 2 – System analizy postaci RPG\Violeta Bachilo\Violeta Bachilo\obj\Debug\net10.0\Violeta Bachilo.AssemblyInfoInputs.cache
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo Zadanie 2 – System analizy postaci RPG\Violeta Bachilo\Violeta Bachilo\obj\Debug\net10.0\Violeta Bachilo.AssemblyInfo.cs
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo Zadanie 2 – System analizy postaci RPG\Violeta Bachilo\Violeta Bachilo\obj\Debug\net10.0\Violeta Bachilo.csproj.CoreCompileInputs.cache
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo Zadanie 2 – System analizy postaci RPG\Violeta Bachilo\Violeta Bachilo\obj\Debug\net10.0\Violeta Bachilo.dll
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo Zadanie 2 – System analizy postaci RPG\Violeta Bachilo\Violeta Bachilo\obj\Debug\net10.0\refint\Violeta Bachilo.dll
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo Zadanie 2 – System analizy postaci RPG\Violeta Bachilo\Violeta Bachilo\obj\Debug\net10.0\Violeta Bachilo.pdb
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo Zadanie 2 – System analizy postaci RPG\Violeta Bachilo\Violeta Bachilo\obj\Debug\net10.0\Violeta Bachilo.genruntimeconfig.cache
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo Zadanie 2 – System analizy postaci RPG\Violeta Bachilo\Violeta Bachilo\obj\Debug\net10.0\ref\Violeta Bachilo.dll
+C:\Users\Danil\OneDrive\Рабочий стол\Violeta Bachilo Zadanie 2 – System analizy postaci RPG\Violeta Bachilo\Violeta Bachilo\obj\Debug\net10.0\Violeta .0D11D6CE.Up2Date
